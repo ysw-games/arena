@@ -1,0 +1,1 @@
+import{r as e}from"./log-CTaNP6Ab.js";function t(e,t,n,r){let i=new Map,a=(e,t)=>{if(e>=n)return 1;if(t>=n)return 0;let o=e*64+t,s=i.get(o);if(s!==void 0)return s;let c=r*a(e+1,t)+(1-r)*a(e,t+1);return i.set(o,c),c};return a(e,t)}var n=t=>1/(1+e(-t));export{t as n,n as t};
